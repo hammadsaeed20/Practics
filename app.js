@@ -14,3 +14,9 @@ let marks = 65;
 if(marks <= 70 && marks >= 30){
     console.log("Your Pass")
 }else("Fail")
+
+// ==========================================
+let amount = prompt("Enter Your Amount");
+if (amount <= 25000 && amount >= 20000){
+    console.log("Your Salary is " + amount);
+}else("Low Salary");
