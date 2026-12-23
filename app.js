@@ -34,3 +34,5 @@ if (number % 2 === 0) {
 } else {
     console.log("Odd Number");
 }
+
+
