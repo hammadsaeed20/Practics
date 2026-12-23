@@ -20,3 +20,10 @@ let amount = prompt("Enter Your Amount");
 if (amount <= 25000 && amount >= 20000){
     console.log("Your Salary is " + amount);
 }else("Low Salary");
+
+// ============================================
+let umer = 20;
+if (age = 20){
+    console.log("Hmmad")
+}
+
