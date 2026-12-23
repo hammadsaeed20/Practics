@@ -27,3 +27,10 @@ if (age = 20){
     console.log("Hmmad")
 }
 
+let number = 15;
+
+if (number % 2 === 0) {
+    console.log("Even Number");
+} else {
+    console.log("Odd Number");
+}
